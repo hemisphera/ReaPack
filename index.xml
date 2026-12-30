@@ -54,5 +54,14 @@
         <source>https://github.com/hemisphera/ReaPack/raw/main/jsfx/Relativator</source>
       </version>
     </reapack>
+    <reapack name="BARP" type="effect" desc="BARP">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi Arpeggiator modeled on the one in Bitwig Studio}]]></description>
+      </metadata>
+      <version name="0.1" author="hemisphera" time="2026-12-30T11:02:26Z">
+        <changelog><![CDATA[Initial release]]></changelog>
+        <source>https://github.com/hemisphera/ReaPack/raw/ec73ad4ef8dafcbdca9480e2ea0408dfe2874ac7/jsfx/BARP</source>
+      </version>
+    </reapack>
   </category>
 </index>
